@@ -34,7 +34,7 @@ export function errorMessage(error: unknown): string {
     case "invalidSettings":
       return `Le fichier de réglages est illisible (${detail}). Corrigez settings.json dans le dossier de données, ou renommez-le pour repartir de réglages vides.`;
     case "formerData":
-      return `Vos notes de draftLoftPad, l’ancien nom de l’application, ne sont pas encore reprises. Elles restent intactes. Fermez draftLoftPad, puis QuillNotePad, et rouvrez QuillNotePad. Détail : ${detail}`;
+      return `Vos notes de draftLoftPad, l’ancien nom de l’application, ne sont pas encore reprises. Elles restent intactes. Fermez draftLoftPad, puis QuillNotePad, et rouvrez QuillNotePad. Si ce message revient, redémarrez l’ordinateur et ouvrez QuillNotePad en premier. Détail : ${detail}`;
     case "noteNotFound":
       return "Cette note n’existe plus. Choisissez-en une autre dans la liste.";
     case "folderNotFound":

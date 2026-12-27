@@ -927,7 +927,8 @@ dialog .folder {
     border-top: 1px solid var(--line);
   }
 
-  /* Sans cela, le message de synchronisation reste sous le bas de la fenêtre. */
+  /* Le message reste visible en bas. Empilé sous la page, il garde sa hauteur : il ne doit pas
+     s'étirer comme il s'étire en largeur dans une grande fenêtre. */
   .bottom {
     display: contents;
   }
@@ -940,6 +941,7 @@ dialog .folder {
   .status-bar {
     border-top: 1px solid var(--line);
     bottom: 0;
+    flex: none;
     position: sticky;
   }
 
