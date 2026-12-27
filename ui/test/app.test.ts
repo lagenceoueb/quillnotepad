@@ -476,7 +476,7 @@ it("garde le thème choisi dans les réglages", async () => {
   click("Réglages");
   const theme = document.querySelector<HTMLSelectElement>("#theme");
   if (!theme) throw new Error("réglage absent");
-  expect(theme.value).toBe("auto");
+  expect(theme.value).toBe("light");
   theme.value = "dark";
   theme.dispatchEvent(new Event("change"));
   expect(document.documentElement.dataset.theme).toBe("dark");

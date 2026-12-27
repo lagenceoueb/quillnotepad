@@ -274,7 +274,7 @@ export function openSettings(initial: AppInfo, actions: SettingsActions): void {
     const folders = info.settings.folders.filter(({ id }) => id !== PHONE_FOLDER);
     const theme = select("theme", THEMES, currentTheme());
     theme.addEventListener("change", () => {
-      chooseTheme(THEMES.find(([key]) => key === theme.value)?.[0] ?? "auto");
+      chooseTheme(THEMES.find(([key]) => key === theme.value)?.[0] ?? currentTheme());
     });
     content.replaceChildren(
       el("section", {}, el("h3", {}, "Apparence"), field("Thème", theme)),

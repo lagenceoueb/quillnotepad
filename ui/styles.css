@@ -1,12 +1,13 @@
 /* Couleurs et traits des dessins de Jm, police du système : aucune police à charger. */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   --text: light-dark(#191919, #f8f8f8);
   --text-soft: light-dark(#5a5557, #cbbfc1);
   --surface: light-dark(#f8f8f8, #1f1b1c);
   --surface-alt: light-dark(#f5e6e8, #33262a);
   --card: light-dark(#fff, #2a2426);
+  --dot: light-dark(#c8d1d9, #453e41);
   --menu: light-dark(#e4eff9, #22313f);
   --line: light-dark(#191919, #cbbfc1);
   --control-line: var(--line);
@@ -26,8 +27,8 @@
   font-size: 100%;
 }
 
-[data-theme="light"] {
-  color-scheme: light;
+[data-theme="auto"] {
+  color-scheme: light dark;
 }
 
 [data-theme="dark"] {
@@ -357,6 +358,19 @@ pre {
 #notes:focus-visible,
 #editor:focus-visible {
   outline-offset: -2px;
+}
+
+/* Page de carnet : un point tous les 5 mm environ, dessiné sans image. Il défile avec les notes. */
+#notes,
+#editor:has(.welcome) {
+  background: radial-gradient(circle, var(--dot) 1px, transparent 1.5px) 0 0 / 1.25rem 1.25rem local;
+}
+
+@media (forced-colors: active), (prefers-contrast: more) {
+  #notes,
+  #editor:has(.welcome) {
+    background-image: none;
+  }
 }
 
 #navigation {
