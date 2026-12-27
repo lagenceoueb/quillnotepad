@@ -2,7 +2,7 @@
 
 Ce qui change pour vous à chaque version. Les numéros suivent la [gestion sémantique de version](https://semver.org/lang/fr/).
 
-## Prochaine version
+## 1.0.0
 
 - Le thème clair devient celui par défaut. « Automatique » et « Sombre » restent au choix dans « Réglages ».
 - Le fond est pointillé comme une page de carnet, derrière les notes et dans la note ouverte.
