@@ -83,7 +83,7 @@ describe("messages", () => {
     expect(errorMessage({ code: "folderUnavailable" })).toContain("Branchez le disque");
     expect(errorMessage(new Error("panne"))).toContain("panne");
     expect(errorMessage({ code: "formerData", message: "occupé" })).toContain(
-      "Fermez draftLoftPad",
+      "redémarrez l’ordinateur",
     );
   });
 });
