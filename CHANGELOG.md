@@ -2,6 +2,11 @@
 
 Ce qui change pour vous à chaque version. Les numéros suivent la [gestion sémantique de version](https://semver.org/lang/fr/).
 
+## Prochaine version
+
+- Le thème clair devient celui par défaut. « Automatique » et « Sombre » restent au choix dans « Réglages ».
+- Le fond est pointillé comme une page de carnet, derrière les notes et dans la note ouverte.
+
 ## 0.2.0
 
 - Le bouton « Mise à jour », en bas de la fenêtre, cherche une nouvelle version sur GitHub. Il affiche ce qu’elle change et vous demande votre accord. Sous Windows et macOS, l’application installe la version et se relance. Sous Linux, elle ouvre la page de téléchargement.

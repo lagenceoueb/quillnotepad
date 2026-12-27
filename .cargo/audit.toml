@@ -1,0 +1,9 @@
+# Failles connues acceptées pour un temps. Chaque entrée dit pourquoi, et quand la retirer.
+[advisories]
+ignore = [
+    # zbus 5.19.0, sous Linux seulement. Un programme de la même session peut couper l'application de
+    # D-Bus : un second lancement ne ramène alors plus la fenêtre déjà ouverte. Les notes n'y passent
+    # pas. Corrigé dans zbus 6.9, que tauri-plugin-single-instance 2.5.5 et tauri-plugin-opener 2.7.3
+    # n'acceptent pas encore. À retirer dès que `cargo tree -i zbus` montre une version corrigée.
+    "RUSTSEC-2026-0724",
+]

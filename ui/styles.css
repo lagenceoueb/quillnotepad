@@ -1,12 +1,13 @@
 /* Couleurs et traits des dessins de Jm, police du système : aucune police à charger. */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   --text: light-dark(#191919, #f8f8f8);
   --text-soft: light-dark(#5a5557, #cbbfc1);
   --surface: light-dark(#f8f8f8, #1f1b1c);
   --surface-alt: light-dark(#f5e6e8, #33262a);
   --card: light-dark(#fff, #2a2426);
+  --dot: light-dark(#c8d1d9, #453e41);
   --menu: light-dark(#e4eff9, #22313f);
   --line: light-dark(#191919, #cbbfc1);
   --control-line: var(--line);
@@ -26,8 +27,8 @@
   font-size: 100%;
 }
 
-[data-theme="light"] {
-  color-scheme: light;
+[data-theme="auto"] {
+  color-scheme: light dark;
 }
 
 [data-theme="dark"] {
@@ -42,6 +43,10 @@
 
 [data-color]:not([data-color="default"]) {
   --control-line: var(--text);
+  --dot: light-dark(
+    color-mix(in srgb, #191919 18%, var(--note)),
+    color-mix(in srgb, #000 40%, var(--note))
+  );
   --note-soft: var(--text);
 }
 
@@ -359,6 +364,12 @@ pre {
   outline-offset: -2px;
 }
 
+/* Page de carnet : un point tous les 5 mm environ, dessiné sans image. Il défile avec le contenu. */
+#notes,
+#editor {
+  background: radial-gradient(circle, var(--dot) 1px, transparent 1.5px) 0 0 / 1.25rem 1.25rem local;
+}
+
 #navigation {
   background: var(--menu);
   padding: 0.5rem;
@@ -502,6 +513,13 @@ li:is(:hover, :focus-within) .picker-toggle {
   border-color: var(--text);
 }
 
+@media (forced-colors: active), (prefers-contrast: more) {
+  #notes,
+  #editor {
+    background-image: none;
+  }
+}
+
 @media (hover: none) {
   .picker-toggle {
     opacity: 1;
@@ -575,7 +593,8 @@ li:is(:hover, :focus-within) .picker-toggle {
 
 /* La note est l'écran de saisie : sa couleur couvre tout, ses champs n'ont pas de cadre. */
 #editor {
-  background: var(--note);
+  background-color: var(--note);
+  background-size: 1.5rem 1.5rem; /* La hauteur d'une ligne de texte. */
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
