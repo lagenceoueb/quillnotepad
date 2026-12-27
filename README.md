@@ -1,7 +1,7 @@
 # QuillNotePad
 
 > [!WARNING]
-> Version d’essai. Nous l’utilisons sous Windows avec un vrai téléphone, mais depuis peu. Avant de lui confier vos notes, copiez leur dossier ailleurs et exportez une sauvegarde depuis Quillpad.
+> Nous utilisons QuillNotePad sous Windows avec un vrai téléphone, mais depuis peu. Avant de lui confier vos notes, copiez leur dossier ailleurs et exportez une sauvegarde depuis Quillpad.
 
 QuillNotePad est une application de notes pour ordinateur. Elle reprend les fonctions de Quillpad, une application Android libre, et échange les notes avec elle par de simples fichiers Markdown, qu’Obsidian sait lire aussi.
 
