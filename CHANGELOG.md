@@ -5,7 +5,7 @@ Ce qui change pour vous à chaque version. Les numéros suivent la [gestion sém
 ## Prochaine version
 
 - Le thème clair devient celui par défaut. « Automatique » et « Sombre » restent au choix dans « Réglages ».
-- Derrière les notes, le fond est pointillé comme une page de carnet.
+- Le fond est pointillé comme une page de carnet, derrière les notes et dans la note ouverte.
 
 ## 0.2.0
 
