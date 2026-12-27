@@ -507,9 +507,9 @@ function dialogText(): string {
   return document.querySelector("dialog")?.textContent ?? "";
 }
 
-it("rend hommage à Quillnote et à Quillpad, et ouvre leurs dépôts", () => {
+it("remercie Quillnote et Quillpad, et ouvre leurs dépôts", () => {
   expect(document.querySelector("footer")?.textContent.replace(/\s+/g, " ")).toContain(
-    "Hommage à Quillnote, de Michael Soultanidis, et à Quillpad, qui l’a repris. Projet indépendant.",
+    "Remerciements à Quillnote, de Michael Soultanidis, et à Quillpad, dont s’inspire ce projet.",
   );
   document.querySelector<HTMLAnchorElement>("#quillnote")?.click();
   document.querySelector<HTMLAnchorElement>("#quillpad")?.click();
